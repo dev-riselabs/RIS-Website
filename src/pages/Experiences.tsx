@@ -77,44 +77,56 @@ const Experiences = () => {
                 <div className="flex flex-col gap-4 text-[13px] text-white/80 leading-relaxed">
                   <div>
                     <span className="font-bold text-white">Status:</span> Upcoming<br/>
-                    <span className="font-bold text-white">Date:</span> 18 July 2026<br/>
+                    <span className="font-bold text-white">Date:</span> 2027<br/>
                     <span className="font-bold text-white">Format:</span> National Innovation & Future Skills Festival
                   </div>
                   <p>
-                    The Makemation National Youth AI Festival Is A Nationwide Movement Introducing Young People To Artificial Intelligence, Creativity, Innovation And Future Skills.
+                    The Makemation National AI Festival is a multi-layered, immersive experience that combines storytelling, skills development, talent discovery and employment pathways within a single, integrated event format for young people across Nigeria
                   </p>
-                  <p>
-                    Designed To Inspire The Next Generation Of Innovators, Creators And Problem-Solvers, The Festival Brings Together Students, Educators, Entrepreneurs, Industry Leaders And Policymakers To Explore How Emerging Technologies Can Help Shape Africa's Future.
-                  </p>
-                  <p>
-                    Inspired By The Makemation Story World, The Festival Extends The Impact Of Storytelling Into Real-World Learning, Innovation And Youth Empowerment. Registration: Aifest.Makemation.Com
-                  </p>
+                  <div className='flex items-center gap-2'><span className="font-bold text-white ">Registration:</span> <a href="http://aifest.makemation.com" target="_blank" rel="noopener noreferrer" className='cursor-pointer text-blue-300 underline'>Click here</a></div>
                 </div>
               }
-              image="/FEATURED_IMG.png"
+              image="/Makemation-National-Youth-AI-Festivals-For-Website.jpg-1-819x1024.jpeg"
             />
             <ContentCard
               category="FEATURED EXPERIENCES"
-              title="Makemation National Youth AI Festivals"
+              title="PARTNERSHIP WITH AFRIFF [AFRICA INTERNATIONAL FILM FESTIVAL]"
               description={
                 <div className="flex flex-col gap-4 text-[13px] text-white/80 leading-relaxed">
                   <div>
-                    <span className="font-bold text-white">Status:</span> Upcoming<br/>
-                    <span className="font-bold text-white">Date:</span> 18 July 2026<br/>
-                    <span className="font-bold text-white">Format:</span> National Innovation & Future Skills Festival
+                    <span className="font-bold text-white">Status:</span> Delivered<br/>
+                    {/* <span className="font-bold text-white">Date:</span> Film, Culture & AI Experience<br/> */}
+                    <span className="font-bold text-white">Format:</span> Film, Culture & AI Experience
                   </div>
                   <p>
-                    The Makemation National Youth AI Festival Is A Nationwide Movement Introducing Young People To Artificial Intelligence, Creativity, Innovation And Future Skills.
+                    To drive local awareness of responsible AI adoption in Africa’s film and creative industries through AI creative masterclasses, industry dialogue and practical demonstrations, alongside the development of an AI in Filmmaking Policy Brief.
                   </p>
                   <p>
-                    Designed To Inspire The Next Generation Of Innovators, Creators And Problem-Solvers, The Festival Brings Together Students, Educators, Entrepreneurs, Industry Leaders And Policymakers To Explore How Emerging Technologies Can Help Shape Africa's Future.
-                  </p>
-                  <p>
-                    Inspired By The Makemation Story World, The Festival Extends The Impact Of Storytelling Into Real-World Learning, Innovation And Youth Empowerment. Registration: Aifest.Makemation.Com
+                   The collaboration champions human centred innovation, creative ownership and responsible AI governance, positioning artificial intelligence as an enabler of African storytelling, cultural expression and creative industry growth.
                   </p>
                 </div>
               }
-              image="/FEATURED_IMG.png"
+              image="/Makemation-National-Youth-AI-Festivals-For-Website.jpg-1-819x1024.jpeg"
+            />
+             <ContentCard
+              category="FEATURED EXPERIENCES"
+              title="LOCAL PARTNER FOR THE LAUNCH OF THE INAUGURAL HARVARD AFROBEATS POLICY REPORT"
+              description={
+                <div className="flex flex-col gap-4 text-[13px] text-white/80 leading-relaxed">
+                  <div>
+                    <span className="font-bold text-white">Status:</span>  Delivered<br/>
+                    {/* <span className="font-bold text-white">Date:</span> Film, Culture & AI Experience<br/> */}
+                    <span className="font-bold text-white">Format:</span> Cultural Policy & Knowledge Initiative
+                  </div>
+                  <p>
+                    Strategic partnership with Harvard University's Centre for African Societies and Economies (CSASE) and Harvard Law School to facilitate the local hosting of the inaugural Harvard Afrobeats Policy
+                  </p>
+                  <p>
+                   Report launch and an accompanying high-level industry convening that sought to promote evidence based research, policy dialogue and stakeholder collaboration to unlock the economic potential of Africa's music, culture and creative industries, while strengthening the ecosystem for data-driven growth, investment, innovation and global competitiveness.
+                  </p>
+                </div>
+              }
+              image="/Makemation-National-Youth-AI-Festivals-For-Website.jpg-1-819x1024.jpeg"
             />
           </Carousel>
         </div>
@@ -139,7 +151,7 @@ const Experiences = () => {
             </div>
 
             {/* Right Column Cards */}
-            <div className="lg:col-span-2 min-w-0 relative">
+            <div className="lg:col-span-2 min-w-0 relative flex ">
               <Swiper
                 modules={[Navigation]}
                 spaceBetween={24}
@@ -156,26 +168,32 @@ const Experiences = () => {
               >
                 {[
                   {
-                    title: "Experience Strategy",
-                    desc: "Designing experiences aligned with audience needs, stakeholder objectives and long-term impact goals.",
+                    title: "Film & Content Production",
+                    desc: "Original films, series, documentaries and screen based stories that explore important ideas and celebrate African excellence",
                     img: "/EXPERIENCE_STRATEGY_IMG.png",
                     bgClass: "bg-accent-purple"
                   },
                   {
-                    title: "Creative Direction",
-                    desc: "Developing compelling concepts, narratives and audience journeys that bring experiences to life.",
+                    title: "Featured Experiences",
+                    desc: "We design and deliver festivals, workshops and cultural experiences that bring together creators, innovators, industry leaders, policymakers and communities around ideas shaping the future",
                     img: "/CREATIVE_DIRECTION_IMG.png",
                     bgClass: "bg-black"
                   },
                   {
-                    title: "Experience Strategy",
-                    desc: "Designing experiences aligned with audience needs, stakeholder objectives and long-term impact goals.",
+                    title: "Creative Technology & AI",
+                    desc: "We combine creativity and technology to create new forms of storytelling, audience engagement and content experiences.",
                     img: "/EXPERIENCE_STRATEGY_IMG.png",
                     bgClass: "bg-accent-purple"
                   },
                   {
-                    title: "Creative Direction",
-                    desc: "Developing compelling concepts, narratives and audience journeys that bring experiences to life.",
+                    title: "Digital Platforms",
+                    desc: "We develop digital platforms that empower creators, connect communities and expand opportunities for creative participation, content creation and cultural expression",
+                    img: "/CREATIVE_DIRECTION_IMG.png",
+                    bgClass: "bg-black"
+                  },
+                  {
+                    title: "Publishing",
+                    desc: "We write, design and publish books, educational resources, policy reports and original contents than showcase African stories, preserve knowledge and contribute to learning and intellectual development",
                     img: "/CREATIVE_DIRECTION_IMG.png",
                     bgClass: "bg-black"
                   }
@@ -310,15 +328,21 @@ const Experiences = () => {
               </SlideUp>
               <SlideUp delay={0.3}>
                 <p className="text-white/80 leading-relaxed text-[15px] md:text-base mb-6">
-                  We measure success not simply by attendance, but by the conversations, partnerships, ideas and opportunities that emerge from every experience.
+                   We combine creative excellence with emerging technologies to develop experiences that are imaginative, impactful and future ready.
                 </p>
               </SlideUp>
               <SlideUp delay={0.4}>
+                <p className="text-white/80 leading-relaxed text-[15px] md:text-base mb-6">
+                  We measure success not simply by attendance, but by the conversations, partnerships, ideas and opportunities that emerge from every experience.
+                </p>
+              </SlideUp>
+             
+              <SlideUp delay={0.5}>
                 <p className="text-white/80 leading-relaxed text-[15px] md:text-base mb-4">
                   Our goal is to create experiences that:
                 </p>
               </SlideUp>
-              <SlideUp delay={0.5}>
+              <SlideUp delay={0.6}>
                 <ul className="text-white/80 leading-relaxed text-[15px] md:text-base space-y-2">
                   <li>• Inspire Learning</li>
                   <li>• Strengthen Communities</li>

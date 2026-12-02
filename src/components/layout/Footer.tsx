@@ -34,8 +34,9 @@ const Footer = () => {
           </div>
           <div className="w-full pt-2">
             <p className="text-white text-[14px] md:text-[15px] leading-relaxed">
-              Rise Interactive Studios is an AI Native creative innovation and futuristic media company whose work is at the centre point of Film, Music, Culture and Technology. We produce world-class intellectual property content and experiences by creating market-generating platforms and blending data and storytelling that amplify voices, inspire action, drive social impact, empower communities and influence policy to strengthen Africa's position as a leader in the global creative economy.
-            </p>
+             Rise Interactive Studios is an AI-native creative innovation and futuristic media company operating within the spaces of film, music, culture and technology.
+The studio develops world-class intellectual property, cinematic storytelling and immersive experiences that blend data, culture and human narratives to amplify under represented voices, inspire action and drive social impact. 
+Through its work, Rise Interactive Studios seeks to empower communities, shape critical conversations and strengthen Africa’s position within the global creative economy. </p>
           </div>
         </div>
 

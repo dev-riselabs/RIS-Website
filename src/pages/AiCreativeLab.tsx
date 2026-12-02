@@ -86,7 +86,7 @@ const AiCreativeLab = () => {
             </div>
             
             {/* Right Column (Cards) */}
-            <div className="w-full lg:w-[65%] min-w-0 relative">
+            <div className="w-full lg:w-[65%] min-w-0 relative ">
               <Swiper
                 modules={[Navigation]}
                 spaceBetween={24}
@@ -99,7 +99,7 @@ const AiCreativeLab = () => {
                   640: { slidesPerView: 2 },
                   1024: { slidesPerView: 2 },
                 }}
-                className="w-full pb-4"
+                className="w-full pb-4 "
               >
                 {[
                   {
@@ -113,18 +113,23 @@ const AiCreativeLab = () => {
                     img: "/AI_CONTENT_PRODUCTION.png"
                   },
                   {
-                    title: "AI Storytelling",
-                    desc: "Exploring new ways to develop narratives, characters and immersive story experiences using emerging technologies.",
+                    title: "AI-Assisted Experiences",
+                    desc: "Designing interactive experiences that blend technology, learning, creativity and participation.",
                     img: "/AI_STORY_TELLING.png"
                   },
                   {
-                    title: "AI Content Production",
-                    desc: "Creating visual, audio and multimedia content powered by intelligent creative tools and workflows.",
+                    title: "Creative Technology",
+                    desc: "Experimenting with tools and systems that help creators work faster, smarter and more effectively.",
+                    img: "/AI_CONTENT_PRODUCTION.png"
+                  },
+                  {
+                    title: "Future Media",
+                    desc: "Exploring new formats, platforms and audience experiences enabled by artificial intelligence and emerging technologies.",
                     img: "/AI_CONTENT_PRODUCTION.png"
                   }
                 ].map((item, idx) => (
-                  <SwiperSlide key={idx} className="!h-auto flex flex-col">
-                    <div className="flex flex-col rounded-[20px] overflow-hidden border border-white/20 bg-transparent shadow-xl hover:-translate-y-1 transition-transform duration-300 flex-1 w-full">
+                  <SwiperSlide key={idx} className="!h-auto flex">
+                    <div className="flex flex-col rounded-[20px] overflow-hidden border border-white/20 bg-transparent shadow-xl hover:-translate-y-1 transition-transform duration-300 flex-1 w-full h-full">
                       <div className="w-full aspect-[4/3] bg-surface-mid relative">
                         <img src={item.img} alt={item.title} className="absolute inset-0 w-full h-full object-cover" />
                       </div>
@@ -178,33 +183,48 @@ const AiCreativeLab = () => {
                   },
                   {
                     title: "Experience Storytelling",
-                    desc: "Using AI-enhanced content systems to support audience engagement and experience amplification.",
+                    desc: "Using AI-enhanced content systems to support audience engagement and experience amplification",
                     img: "/AI_EXPERIENCE_STORYTELLING.png"
                   },
                   {
-                    title: "AI-Powered Content Production",
-                    desc: "Development of promotional videos, visual assets, explainers and multimedia content using AI-assisted workflows.",
+                    title: "Innovation Education",
+                    desc: "Designing experiences and learning opportunities that help young people understand and engage with emerging technologies",
                     img: "/AI_POWERED_CONTENT_PRODUCTION.png"
                   },
                   {
-                    title: "Experience Storytelling",
-                    desc: "Using AI-enhanced content systems to support audience engagement and experience amplification.",
+                    title: "Creative Research & Development",
+                    desc: "Exploring how AI can support creators, educators, storytellers and cultural institutions.",
                     img: "/AI_EXPERIENCE_STORYTELLING.png"
-                  }
+                  },
+                   {
+                    title: "Humachines Making Films Challenge",
+                    desc: "One of our flagship initiatives exploring the intersection of creativity and artificial intelligence. Hosted through DeyMake, the challenge encourages creators to experiment with AI-powered tools and develop original content that demonstrates the possibilities of human creativity enhanced by emerging technologies.",
+                    img: "/AI_EXPERIENCE_STORYTELLING.png"
+                  },
                 ].map((item, idx) => (
-                  <SwiperSlide key={idx} className="!h-auto flex flex-col">
-                    <div className="flex flex-col rounded-[20px] overflow-hidden border border-white/20 bg-transparent shadow-xl hover:-translate-y-1 transition-transform duration-300 flex-1 w-full">
-                      <div className="w-full aspect-[4/3] bg-surface-mid relative">
-                        <img src={item.img} alt={item.title} className="absolute inset-0 w-full h-full object-cover" />
-                      </div>
-                      <div className="p-6 md:p-8 flex flex-col flex-1">
-                        <h3 className="text-lg md:text-xl font-bold text-white mb-3">{item.title}</h3>
-                        <p className="text-white/80 text-[13px] md:text-sm leading-relaxed">
-                          {item.desc}
-                        </p>
-                      </div>
-                    </div>
-                  </SwiperSlide>
+                 <SwiperSlide key={idx} className="!h-auto flex">
+  <div className="flex flex-col h-full rounded-[20px] overflow-hidden border border-white/20 bg-transparent shadow-xl hover:-translate-y-1 transition-transform duration-300 w-full">
+
+    <div className="w-full aspect-[4/3] bg-surface-mid relative">
+      <img
+        src={item.img}
+        alt={item.title}
+        className="absolute inset-0 w-full h-full object-cover"
+      />
+    </div>
+
+    <div className="p-6 md:p-8 flex flex-col flex-1">
+      <h3 className="text-lg md:text-xl font-bold text-white mb-3">
+        {item.title}
+      </h3>
+
+      <p className="text-white/80 text-[13px] md:text-sm leading-relaxed">
+        {item.desc}
+      </p>
+    </div>
+
+  </div>
+</SwiperSlide>
                 ))}
               </Swiper>
               

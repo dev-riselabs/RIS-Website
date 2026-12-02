@@ -68,45 +68,7 @@ const StoryWorlds = () => {
         </div>
 
         <div className="relative z-10 w-full pt-20">
-          <Carousel>
-            <ContentCard
-              category="FEATURED STORY WORLDS"
-              title="Makemation"
-              description={
-                <div className="flex flex-col gap-4 text-[13px] text-white/80 leading-relaxed">
-                  <div>
-                    <span className="font-bold text-white">Status:</span> Released<br />
-                    <span className="font-bold text-white">Formats:</span> Feature Film | Festival | Educational Experiences
-                  </div>
-                  <p>
-                    Makemation Is A Pioneering African Story World Exploring The Relationship Between Artificial Intelligence, Innovation, Creativity And Future Skills.
-                  </p>
-                  <p>
-                    What Began As A Feature Film Has Evolved Into A Broader Ecosystem That Includes Educational Engagement, Youth Innovation Initiatives And The Makemation National Youth AI Festivals, Inspiring Young People To Imagine And Build The Future.
-                  </p>
-                </div>
-              }
-              image="/MAKEMATION_IMG.png"
-            />
-            <div id="series">
-              <ContentCard
-                category="ORIGINAL SERIES"
-                title="Popular Jingo"
-                description={
-                <div className="flex flex-col gap-4 text-[13px] text-white/80 leading-relaxed">
-                  <div>
-                    <span className="font-bold text-white">Format:</span> Podcast Series<br />
-                    <span className="font-bold text-white">Status:</span> In Development
-                  </div>
-                  <p>
-                    Hosted By Toyosi Akerele-Ogunsiji, Popular Jingo Features Engaging Conversations With Leaders, Innovators, Creators And Changemakers Exploring Ideas, Opportunities And The Forces Shaping Africa And The World. Through Thoughtful Dialogue And Diverse Perspectives, The Series Creates A Space For Learning, Reflection And Meaningful Conversation.
-                  </p>
-                </div>
-              }
-              image="/THE_FUTURE_IS_BRIGHT.png"
-            />
-            </div>
-          </Carousel>
+        
           <Carousel>
             <ContentCard
               category="FEATURED STORY WORLDS"
@@ -221,7 +183,7 @@ const StoryWorlds = () => {
           </div>
         </div>
 
-<div className='mx-[5%] md:mx-[10%] relative pb-20'>
+{/* <div className='mx-[5%] md:mx-[10%] relative pb-20'>
   <SlideUp delay={0.1}>
     <p className='text-white text-xl  text-center max-w-3xl mx-auto'>We believe African stories deserve the opportunity to <br /> reach audiences wherever they are.</p>
   </SlideUp>
@@ -230,7 +192,7 @@ const StoryWorlds = () => {
           <FadeIn>
             <img src="/BEYOND_IMG.png" alt="" className='w-[600px]' />
           </FadeIn>
-        </div>
+        </div> */}
 
 <div className='pt-20 mx-[5%] md:mx-[10%] relative'>
          <div className="grid grid-cols-1 lg:grid-cols-2 gap-12 lg:gap-16 items-center">

@@ -133,28 +133,32 @@ const About = () => {
       </div>
 
       {/* Carousel Section */}
-      <div className="relative z-10 w-full  pb-24">
-        <div className="-mt-16 md:-mt-20 relative z-20">
+      <div className=" relative ">
           <Carousel>
             <ContentCard
-              category="WHAT WE CREATE"
+              category="What we create"
               title="Productions"
-              description="Films, documentaries, series and screen-based storytelling experiences."
+              description="Creating films, documentaries, original series and screen-based stories that entertain, inspire and drive conversations."
               buttonText="View slate"
-              // image="/AWOLOWO_IMG.png"
-              image="/HERO_CAROUSEL_IMG.jpeg"
+              // image="/HERO_CAROUSEL_IMG.png"
+              image="/Makemation-National-Youth-AI-Festivals-For-Website.jpg-1-819x1024.jpeg"
             />
             <ContentCard
               category="Original Series"
               title="Popular Jingo"
               description="Hosted By Toyosi Akerele-Ogunsiji, Popular Jingo Features Engaging Conversations With Leaders, Innovators, Creators And Changemakers Exploring Ideas, Opportunities And The Forces Shaping Africa And The World. Through Thoughtful Dialogue And Diverse Perspectives, The Series Creates A Space For Learning, Reflection And Meaningful Conversation."
-              buttonText="View episodes"
               // image="/HERO_CAROUSEL_IMG.png"
-              image="/HERO_CAROUSEL_IMG.jpeg"
+              image="/Makemation-National-Youth-AI-Festivals-For-Website.jpg-1-819x1024.jpeg"
+            />
+            <ContentCard
+              category="Featured Experiences"
+              title="Makemation National Youth AI Festivals"
+              description="The Makemation National Youth AI Festival Is A Nationwide Movement Introducing Young People To Artificial Intelligence, Creativity, Innovation And Future Skills. Designed To Inspire The Next Generation Of Innovators, Creators And Problem-Solvers, The Festival Brings Together Students, Educators, Entrepreneurs, Industry Leaders And Policymakers To Explore How Emerging Technologies Can Help Shape Africa's Future."
+              // image="/HERO_CAROUSEL_IMG.png"
+              image="/Makemation-National-Youth-AI-Festivals-For-Website.jpg-1-819x1024.jpeg"
             />
           </Carousel>
         </div>
-      </div>
 
       {/* Approach & Impact Section */}
       <div className="relative w-full bg-surface overflow-hidden">
@@ -248,6 +252,21 @@ const About = () => {
                 <SwiperSlide className="!w-auto">
                   <div className="w-[220px] lg:w-[240px] h-[220px] rounded-xl bg-accent-blue-alt p-8 flex items-center justify-center text-center hover:scale-[1.02] transition-transform">
                     <h4 className="text-white font-bold text-sm md:text-[15px] leading-tight">Creative Economy Growth</h4>
+                  </div>
+                </SwiperSlide>
+                <SwiperSlide className="!w-auto">
+                  <div className="w-[220px] lg:w-[240px] h-[220px] rounded-xl bg-accent-green-alt p-8 flex items-center justify-center text-center hover:scale-[1.02] transition-transform">
+                    <h4 className="text-white font-bold text-sm md:text-[15px] leading-tight">AI Literacy</h4>
+                  </div>
+                </SwiperSlide>
+                <SwiperSlide className="!w-auto">
+                  <div className="w-[220px] lg:w-[240px] h-[220px] rounded-xl bg-accent-magenta p-8 flex items-center justify-center text-center hover:scale-[1.02] transition-transform">
+                    <h4 className="text-white font-bold text-sm md:text-[15px] leading-tight">Cultural Preservation</h4>
+                  </div>
+                </SwiperSlide>
+                <SwiperSlide className="!w-auto">
+                  <div className="w-[220px] lg:w-[240px] h-[220px] rounded-xl bg-accent-blue-alt p-8 flex items-center justify-center text-center hover:scale-[1.02] transition-transform">
+                    <h4 className="text-white font-bold text-sm md:text-[15px] leading-tight">Creator Empowerment and Community Building</h4>
                   </div>
                 </SwiperSlide>
               </Swiper>
@@ -352,11 +371,12 @@ const About = () => {
               className="w-full pb-4"
             >
               {[
-                { name: "Team Member", role: "Leadership", image: "/FOR_FILMMAKERS.png" },
-                { name: "Team Member", role: "Leadership", image: "/FOR_EDUCATORS.png" },
-                { name: "Team Member", role: "Leadership", image: "/FOR_INVESTORS.png" },
-                { name: "Team Member", role: "Leadership", image: "/FOR_CREATORS_4.png" },
-                { name: "Team Member", role: "Leadership", image: "/AI_LAB_IMG.png" },
+                { name: "Toyosi Akerele-Ogunsiji", role: "Founder", image: "/FOR_FILMMAKERS.png" },
+                { name: "Paul Ehighe", role: "Manager, Administration and Projects", image: "/FOR_EDUCATORS.png" },
+                { name: "Samuel Oluwaseun Adeyemi", role: "Ceative Lead", image: "/FOR_INVESTORS.png" },
+                { name: "Taofeeq Abidemi Ogunsanya", role: "Technical Lead", image: "/FOR_CREATORS_4.png" },
+                { name: "Winner Effiong Duff", role: "UI/UX Designer", image: "/AI_LAB_IMG.png" },
+                 { name: "Anthonia Akighga Iveren", role: "TExecutive Assistan", image: "/FOR_CREATORS_4.png" },
               ].map((item, idx) => (
                 <SwiperSlide key={idx}>
                   <div className="w-full aspect-[3/4] rounded-3xl overflow-hidden relative shadow-lg group bg-black/50">
