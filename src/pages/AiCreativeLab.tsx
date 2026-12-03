@@ -60,8 +60,8 @@ const AiCreativeLab = () => {
       {/* Explore & Action Section */}
       <div id="creative-technology" className="relative w-full overflow-hidden pb-32 scroll-mt-24">
         {/* Background SVG Curve */}
-        <div className="absolute top-0 left-0 w-full z-0 opacity-100 pointer-events-none overflow-hidden h-full min-h-[1525px] max-w-full flex justify-start md:justify-center">
-          <svg width="1440" height="1525" viewBox="0 0 1440 1525" fill="none" xmlns="http://www.w3.org/2000/svg" className="min-w-[1440px] w-full h-auto object-cover md:object-contain object-left-top md:object-top opacity-80">
+        <div className="absolute top-0 left-0 w-full z-0 opacity-100 pointer-events-none overflow-hidden h-full min-h-381.75 max-w-full flex justify-start md:justify-center">
+          <svg width="1440" height="1525" viewBox="0 0 1440 1525" fill="none" xmlns="http://www.w3.org/2000/svg" className="min-w-360 w-full h-auto object-cover md:object-contain object-top-left md:object-top opacity-80">
             <path fillRule="evenodd" clipRule="evenodd" d="M1450.96 1391.79C1450.96 1391.79 1192.14 1252.22 915.885 1472.59C639.63 1692.95 573.699 1147.18 361.467 1147.18C149.235 1147.18 33.72 1391.79 33.72 1391.79L-60 396.839C-60 396.839 17.6459 238.911 284.911 38.7463C552.176 -161.418 792.742 479.108 1024.04 479.108C1255.35 479.108 1500 4.95703 1500 4.95703L1450.96 1391.79Z" fill="#44BB3D" fillOpacity="0.3"/>
           </svg>
         </div>
@@ -128,9 +128,9 @@ const AiCreativeLab = () => {
                     img: "/AI_CONTENT_PRODUCTION.png"
                   }
                 ].map((item, idx) => (
-                  <SwiperSlide key={idx} className="!h-auto flex">
+                  <SwiperSlide key={idx} className="h-auto! flex">
                     <div className="flex flex-col rounded-[20px] overflow-hidden border border-white/20 bg-transparent shadow-xl hover:-translate-y-1 transition-transform duration-300 flex-1 w-full h-full">
-                      <div className="w-full aspect-[4/3] bg-surface-mid relative">
+                      <div className="w-full aspect-4/3 bg-surface-mid relative">
                         <img src={item.img} alt={item.title} className="absolute inset-0 w-full h-full object-cover" />
                       </div>
                       <div className="p-6 md:p-8 flex flex-col flex-1">
@@ -202,10 +202,10 @@ const AiCreativeLab = () => {
                     img: "/AI_EXPERIENCE_STORYTELLING.png"
                   },
                 ].map((item, idx) => (
-                 <SwiperSlide key={idx} className="!h-auto flex">
+                 <SwiperSlide key={idx} className="h-auto! flex">
   <div className="flex flex-col h-full rounded-[20px] overflow-hidden border border-white/20 bg-transparent shadow-xl hover:-translate-y-1 transition-transform duration-300 w-full">
 
-    <div className="w-full aspect-[4/3] bg-surface-mid relative">
+    <div className="w-full aspect-4/3 bg-surface-mid relative">
       <img
         src={item.img}
         alt={item.title}
@@ -267,8 +267,8 @@ const AiCreativeLab = () => {
       {/* AI Initiatives Section */}
       <div id="ai-storytelling" className="relative w-full overflow-hidden pb-32 pt-10 scroll-mt-24">
         {/* Background SVG Curve */}
-        <div className="absolute top-0 left-0 w-full z-0 opacity-100 pointer-events-none overflow-hidden h-full min-h-[1232px] max-w-full flex justify-end md:justify-center">
-          <svg width="1440" height="1232" viewBox="0 0 1440 1232" fill="none" xmlns="http://www.w3.org/2000/svg" className="min-w-[1440px] w-full h-auto object-cover md:object-contain object-right-top md:object-top opacity-80">
+        <div className="absolute top-0 left-0 w-full z-0 opacity-100 pointer-events-none overflow-hidden h-full min-h-308 max-w-full flex justify-end md:justify-center">
+          <svg width="1440" height="1232" viewBox="0 0 1440 1232" fill="none" xmlns="http://www.w3.org/2000/svg" className="min-w-360 w-full h-auto object-cover md:object-contain object-top-right md:object-top opacity-80">
             <path fillRule="evenodd" clipRule="evenodd" d="M1394.73 1124.38C1394.73 1124.38 1155.82 1011.63 900.817 1189.66C645.812 1367.68 584.953 926.771 389.047 926.771C193.14 926.771 86.5106 1124.38 86.5106 1124.38L0 320.594C0 320.594 71.6731 193.009 318.379 31.3019C565.086 -130.405 787.146 387.057 1000.66 387.057C1214.17 387.057 1440 4.00464 1440 4.00464L1394.73 1124.38Z" fill="#1A237E" fillOpacity="0.3"/>
           </svg>
         </div>
@@ -351,33 +351,33 @@ const AiCreativeLab = () => {
         </SlideUp>
 
         <div className="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-3 gap-4 md:gap-6">
-          <div className="bg-[#FF4B4B] rounded-[20px] p-6 md:p-8 flex items-center justify-center text-center min-h-[140px] shadow-xl hover:scale-[1.02] transition-transform">
+          <div className="bg-[#FF4B4B] rounded-[20px] p-6 md:p-8 flex items-center justify-center text-center min-h-35 shadow-xl hover:scale-[1.02] transition-transform">
             <span className="text-white font-bold text-sm md:text-[15px] drop-shadow-md px-2">Artificial Intelligence</span>
           </div>
-          <div className="bg-accent-cyan rounded-[20px] p-6 md:p-8 flex items-center justify-center text-center min-h-[140px] shadow-xl hover:scale-[1.02] transition-transform">
+          <div className="bg-accent-cyan rounded-[20px] p-6 md:p-8 flex items-center justify-center text-center min-h-35 shadow-xl hover:scale-[1.02] transition-transform">
             <span className="text-white font-bold text-sm md:text-[15px] drop-shadow-md px-2">Storytelling</span>
           </div>
-          <div className="bg-accent-green rounded-[20px] p-6 md:p-8 flex items-center justify-center text-center min-h-[140px] shadow-xl hover:scale-[1.02] transition-transform">
+          <div className="bg-accent-green rounded-[20px] p-6 md:p-8 flex items-center justify-center text-center min-h-35 shadow-xl hover:scale-[1.02] transition-transform">
             <span className="text-white font-bold text-sm md:text-[15px] drop-shadow-md px-2">Film &amp; Media</span>
           </div>
           
-          <div className="bg-accent-brown rounded-[20px] p-6 md:p-8 flex items-center justify-center text-center min-h-[140px] shadow-xl hover:scale-[1.02] transition-transform">
+          <div className="bg-accent-brown rounded-[20px] p-6 md:p-8 flex items-center justify-center text-center min-h-35 shadow-xl hover:scale-[1.02] transition-transform">
             <span className="text-white font-bold text-sm md:text-[15px] drop-shadow-md px-2">Education</span>
           </div>
-          <div className="bg-[#B533FF] rounded-[20px] p-6 md:p-8 flex items-center justify-center text-center min-h-[140px] shadow-xl hover:scale-[1.02] transition-transform">
+          <div className="bg-[#B533FF] rounded-[20px] p-6 md:p-8 flex items-center justify-center text-center min-h-35 shadow-xl hover:scale-[1.02] transition-transform">
             <span className="text-white font-bold text-sm md:text-[15px] drop-shadow-md px-2">Culture</span>
           </div>
-          <div className="bg-accent-blue-bright rounded-[20px] p-6 md:p-8 flex items-center justify-center text-center min-h-[140px] shadow-xl hover:scale-[1.02] transition-transform">
+          <div className="bg-accent-blue-bright rounded-[20px] p-6 md:p-8 flex items-center justify-center text-center min-h-35 shadow-xl hover:scale-[1.02] transition-transform">
             <span className="text-white font-bold text-sm md:text-[15px] drop-shadow-md px-2">Creativity</span>
           </div>
           
-          <div className="bg-accent-pink rounded-[20px] p-6 md:p-8 flex items-center justify-center text-center min-h-[140px] shadow-xl hover:scale-[1.02] transition-transform">
+          <div className="bg-accent-pink rounded-[20px] p-6 md:p-8 flex items-center justify-center text-center min-h-35 shadow-xl hover:scale-[1.02] transition-transform">
             <span className="text-white font-bold text-sm md:text-[15px] drop-shadow-md px-2">Community Engagement</span>
           </div>
-          <div className="bg-accent-cyan rounded-[20px] p-6 md:p-8 flex items-center justify-center text-center min-h-[140px] shadow-xl hover:scale-[1.02] transition-transform">
+          <div className="bg-accent-cyan rounded-[20px] p-6 md:p-8 flex items-center justify-center text-center min-h-35 shadow-xl hover:scale-[1.02] transition-transform">
             <span className="text-white font-bold text-sm md:text-[15px] drop-shadow-md px-2">Future Skills</span>
           </div>
-          <div className="bg-accent-orange rounded-[20px] p-6 md:p-8 flex items-center justify-center text-center min-h-[140px] shadow-xl hover:scale-[1.02] transition-transform">
+          <div className="bg-accent-orange rounded-[20px] p-6 md:p-8 flex items-center justify-center text-center min-h-35 shadow-xl hover:scale-[1.02] transition-transform">
             <span className="text-white font-bold text-sm md:text-[15px] drop-shadow-md px-2">Emerging Technologies</span>
           </div>
         </div>
@@ -419,7 +419,7 @@ const AiCreativeLab = () => {
       {/* The Future Is Creative Section */}
       <div className="relative z-10 mx-[5%] md:mx-[10%] pt-10 pb-20">
         <div 
-          className="relative w-full rounded-[32px] overflow-hidden p-8 md:p-12 lg:p-20 shadow-2xl border border-surface-light bg-cover bg-center backdrop-blur-sm"
+          className="relative w-full rounded-4xl overflow-hidden p-8 md:p-12 lg:p-20 shadow-2xl border border-surface-light bg-cover bg-center backdrop-blur-sm"
           style={{ backgroundImage: 'url(/CAROUSEL_CARD_BG.png)' }}
         >
           <div className="relative z-10 grid grid-cols-1 lg:grid-cols-12 gap-12 lg:gap-20 items-center">
@@ -427,7 +427,7 @@ const AiCreativeLab = () => {
             {/* Left Column (Image) */}
             <div className="lg:col-span-5 w-full">
               <FadeIn>
-                <div className="bg-white rounded-[24px] p-8 md:p-12 shadow-2xl flex items-center justify-center aspect-square w-full max-w-[400px] mx-auto lg:mx-0">
+                <div className="bg-white rounded-3xl p-8 md:p-12 shadow-2xl flex items-center justify-center aspect-square w-full max-w-100 mx-auto lg:mx-0">
                   <img 
                     src="/POPULAR_JING_IMG.png" 
                     alt="Popular Jing Podcast" 

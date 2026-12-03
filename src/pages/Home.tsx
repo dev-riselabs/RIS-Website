@@ -50,7 +50,7 @@ const Home = () => {
         {/* Hero Section */}
         <div className="relative w-full text-white flex flex-col">
           {/* Background Video */}
-          <div className="w-full h-[70vh] lg:h-[100vh] aspect-video overflow-hidden bg-black relative">
+          <div className="w-full h-[70vh] lg:h-screen aspect-video overflow-hidden bg-black relative">
             <video
               ref={videoRef}
               src="/hero_video.mp4"
@@ -105,7 +105,7 @@ const Home = () => {
               description="Creating films, documentaries, original series and screen-based stories that entertain, inspire and drive conversations."
               buttonText="View slate"
               // image="/HERO_CAROUSEL_IMG.png"
-              image="/Makemation-National-Youth-AI-Festivals-For-Website.jpg-1-819x1024.jpeg"
+              image="/MAKEMATION_IMG.png"
             />
             <ContentCard
               category="Original Series"
@@ -120,6 +120,20 @@ const Home = () => {
               description="The Makemation National Youth AI Festival Is A Nationwide Movement Introducing Young People To Artificial Intelligence, Creativity, Innovation And Future Skills. Designed To Inspire The Next Generation Of Innovators, Creators And Problem-Solvers, The Festival Brings Together Students, Educators, Entrepreneurs, Industry Leaders And Policymakers To Explore How Emerging Technologies Can Help Shape Africa's Future."
               // image="/HERO_CAROUSEL_IMG.png"
               image="/Makemation-National-Youth-AI-Festivals-For-Website.jpg-1-819x1024.jpeg"
+            />
+            <ContentCard
+              category="Featured Experiences"
+              title="Afrobeat Policy Report Launch"
+              description="The Makemation National Youth AI Festival Is A Nationwide Movement Introducing Young People To Artificial Intelligence, Creativity, Innovation And Future Skills. Designed To Inspire The Next Generation Of Innovators, Creators And Problem-Solvers, The Festival Brings Together Students, Educators, Entrepreneurs, Industry Leaders And Policymakers To Explore How Emerging Technologies Can Help Shape Africa's Future."
+              // image="/HERO_CAROUSEL_IMG.png"
+              image="/Carousel_image/Afrobeat Policy Launch/IMG_0380 1.jpg"
+            />
+            <ContentCard
+              category="Featured Experiences"
+              title="AFRIFF"
+              description="The Makemation National Youth AI Festival Is A Nationwide Movement Introducing Young People To Artificial Intelligence, Creativity, Innovation And Future Skills. Designed To Inspire The Next Generation Of Innovators, Creators And Problem-Solvers, The Festival Brings Together Students, Educators, Entrepreneurs, Industry Leaders And Policymakers To Explore How Emerging Technologies Can Help Shape Africa's Future."
+              // image="/HERO_CAROUSEL_IMG.png"
+              image="/Carousel_image/AFRIFF/IMG_2280.jpg"
             />
           </Carousel>
         </div>
@@ -152,7 +166,7 @@ const Home = () => {
             </div>
 
             {/* Right Carousel */}
-            <div className="flex-1 w-full max-w-[700px] relative">
+            <div className="flex-1 w-full max-w-175 relative">
               <FadeIn delay={0.4}>
                 <Swiper
                   modules={[Navigation]}
@@ -170,17 +184,17 @@ const Home = () => {
                       footerText="View Productions"
                     />
                   </SwiperSlide>
-                  <SwiperSlide>
+                  {/* <SwiperSlide>
                     <VerticalPosterCard
                       // image="/AWOLOWO_IMG.png"
-                      image="/HERO_CAROUSEL_IMG.jpeg"
+                      image="/Makemation-National-Youth-AI-Festivals-For-Website.jpg-1-819x1024.jpeg"
                       footerText="Currently in Development"
                     />
-                  </SwiperSlide>
+                  </SwiperSlide> */}
                   <SwiperSlide>
                     <VerticalPosterCard
                       // image="/HERO_CAROUSEL_IMG.png"
-                      image="/HERO_CAROUSEL_IMG.jpeg"
+                      image="/Carousel_image/Gen. TY Danjuma/TY Danjuma Documentary Design.jpg"
                       footerText="Coming Soon"
                     />
                   </SwiperSlide>
@@ -245,29 +259,44 @@ const Home = () => {
                     return '<span class="' + className + ' custom-bullet"></span>';
                   },
                 }}
-                className="w-full max-w-[1200px] mx-auto"
+                className="w-full max-w-300 mx-auto"
               >
                 <SwiperSlide>
                   <ExperienceCard
-                    title="Makemation National Youth AI Festivals"
+                    title="Makemation Premiere"
                     description="Africa's Pioneering AI-Inspired Storytelling Franchise Driving Conversations Around Innovation, Education And The Future Of Work."
-                    image="/MAINMAKEMATION_IMG.png"
+                    image="/Carousel_image/Makemation Premiere/5G3A0128.jpg"
                   />
                 </SwiperSlide>
                 <SwiperSlide>
                   <ExperienceCard
-                    title="Rise Interactive Forums"
+                    title="AFRIFF"
                     description="Connecting innovators and creators."
                     // image="/HERO_CAROUSEL_IMG.png"
-                    image="/HERO_CAROUSEL_IMG.jpeg"
+                    image="/Carousel_image/AFRIFF/IMG_2280.jpg"
                   />
                 </SwiperSlide>
                 <SwiperSlide>
                   <ExperienceCard
-                    title="Creator Workshops"
+                    title="Afrobeat Policy Launch"
                     description="Empowering the next generation of storytellers."
                     // image="/HERO_CAROUSEL_IMG.png"
-                    image="/HERO_CAROUSEL_IMG.jpeg"
+                    image="/Carousel_image/Afrobeat Policy Launch/IMG_0380 1.jpg"
+                  />
+                </SwiperSlide>
+                <SwiperSlide>
+                  <ExperienceCard
+                    title="Makemation Premiere"
+                    description="Africa's Pioneering AI-Inspired Storytelling Franchise Driving Conversations Around Innovation, Education And The Future Of Work."
+                    image="/Carousel_image/Makemation Premiere/TSKL5144.jpg"
+                  />
+                </SwiperSlide>
+                <SwiperSlide>
+                  <ExperienceCard
+                    title="Afrobeat Policy Launch"
+                    description="Empowering the next generation of storytellers."
+                    // image="/HERO_CAROUSEL_IMG.png"
+                    image="/Carousel_image/Afrobeat Policy Launch/IMG_0255.jpg"
                   />
                 </SwiperSlide>
               </Swiper>
@@ -289,7 +318,7 @@ const Home = () => {
             <img
               src="/HUMAN_MACHINES_IMG.png"
               alt="Humachines Creative Challenge"
-              className="relative z-10 w-[90%] max-w-[500px] object-contain drop-shadow-2xl hover:scale-105 transition-transform duration-500"
+              className="relative z-10 w-[90%] max-w-125 object-contain drop-shadow-2xl hover:scale-105 transition-transform duration-500"
             />
           </FadeIn>
         </div>
@@ -406,7 +435,7 @@ const Home = () => {
               <img
                 src="/DEYMAKE_IMG.png"
                 alt="DeyMake Platform"
-                className="w-[700px] mx-auto object-contain drop-shadow-2xl"
+                className="w-175 mx-auto object-contain drop-shadow-2xl"
               />
             </div>
           </div>

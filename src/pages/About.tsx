@@ -134,14 +134,14 @@ const About = () => {
 
       {/* Carousel Section */}
       <div className=" relative ">
-          <Carousel>
+         <Carousel>
             <ContentCard
               category="What we create"
               title="Productions"
               description="Creating films, documentaries, original series and screen-based stories that entertain, inspire and drive conversations."
               buttonText="View slate"
               // image="/HERO_CAROUSEL_IMG.png"
-              image="/Makemation-National-Youth-AI-Festivals-For-Website.jpg-1-819x1024.jpeg"
+              image="/MAKEMATION_IMG.png"
             />
             <ContentCard
               category="Original Series"
@@ -156,6 +156,20 @@ const About = () => {
               description="The Makemation National Youth AI Festival Is A Nationwide Movement Introducing Young People To Artificial Intelligence, Creativity, Innovation And Future Skills. Designed To Inspire The Next Generation Of Innovators, Creators And Problem-Solvers, The Festival Brings Together Students, Educators, Entrepreneurs, Industry Leaders And Policymakers To Explore How Emerging Technologies Can Help Shape Africa's Future."
               // image="/HERO_CAROUSEL_IMG.png"
               image="/Makemation-National-Youth-AI-Festivals-For-Website.jpg-1-819x1024.jpeg"
+            />
+            <ContentCard
+              category="Featured Experiences"
+              title="Afrobeat Policy Report Launch"
+              description="The Makemation National Youth AI Festival Is A Nationwide Movement Introducing Young People To Artificial Intelligence, Creativity, Innovation And Future Skills. Designed To Inspire The Next Generation Of Innovators, Creators And Problem-Solvers, The Festival Brings Together Students, Educators, Entrepreneurs, Industry Leaders And Policymakers To Explore How Emerging Technologies Can Help Shape Africa's Future."
+              // image="/HERO_CAROUSEL_IMG.png"
+              image="/Carousel_image/Afrobeat Policy Launch/IMG_0380 1.jpg"
+            />
+            <ContentCard
+              category="Featured Experiences"
+              title="AFRIFF"
+              description="The Makemation National Youth AI Festival Is A Nationwide Movement Introducing Young People To Artificial Intelligence, Creativity, Innovation And Future Skills. Designed To Inspire The Next Generation Of Innovators, Creators And Problem-Solvers, The Festival Brings Together Students, Educators, Entrepreneurs, Industry Leaders And Policymakers To Explore How Emerging Technologies Can Help Shape Africa's Future."
+              // image="/HERO_CAROUSEL_IMG.png"
+              image="/Carousel_image/AFRIFF/IMG_2280.jpg"
             />
           </Carousel>
         </div>
@@ -239,33 +253,33 @@ const About = () => {
                 }}
                 className="w-full pb-4"
               >
-                <SwiperSlide className="!w-auto">
-                  <div className="w-[220px] lg:w-[240px] h-[220px] rounded-xl bg-accent-green-alt p-8 flex items-center justify-center text-center hover:scale-[1.02] transition-transform">
+                <SwiperSlide className="w-auto!">
+                  <div className="w-55 lg:w-60 h-55 rounded-xl bg-accent-green-alt p-8 flex items-center justify-center text-center hover:scale-[1.02] transition-transform">
                     <h4 className="text-white font-bold text-sm md:text-[15px] leading-tight">Youth Development</h4>
                   </div>
                 </SwiperSlide>
-                <SwiperSlide className="!w-auto">
-                  <div className="w-[220px] lg:w-[240px] h-[220px] rounded-xl bg-accent-magenta p-8 flex items-center justify-center text-center hover:scale-[1.02] transition-transform">
+                <SwiperSlide className="w-auto!">
+                  <div className="w-55 lg:w-60 h-55 rounded-xl bg-accent-magenta p-8 flex items-center justify-center text-center hover:scale-[1.02] transition-transform">
                     <h4 className="text-white font-bold text-sm md:text-[15px] leading-tight">Future Skills Education</h4>
                   </div>
                 </SwiperSlide>
-                <SwiperSlide className="!w-auto">
-                  <div className="w-[220px] lg:w-[240px] h-[220px] rounded-xl bg-accent-blue-alt p-8 flex items-center justify-center text-center hover:scale-[1.02] transition-transform">
+                <SwiperSlide className="w-auto!">
+                  <div className="w-55 lg:w-60 h-55 rounded-xl bg-accent-blue-alt p-8 flex items-center justify-center text-center hover:scale-[1.02] transition-transform">
                     <h4 className="text-white font-bold text-sm md:text-[15px] leading-tight">Creative Economy Growth</h4>
                   </div>
                 </SwiperSlide>
-                <SwiperSlide className="!w-auto">
-                  <div className="w-[220px] lg:w-[240px] h-[220px] rounded-xl bg-accent-green-alt p-8 flex items-center justify-center text-center hover:scale-[1.02] transition-transform">
+                <SwiperSlide className="w-auto!">
+                  <div className="w-55 lg:w-60 h-55 rounded-xl bg-accent-green-alt p-8 flex items-center justify-center text-center hover:scale-[1.02] transition-transform">
                     <h4 className="text-white font-bold text-sm md:text-[15px] leading-tight">AI Literacy</h4>
                   </div>
                 </SwiperSlide>
-                <SwiperSlide className="!w-auto">
-                  <div className="w-[220px] lg:w-[240px] h-[220px] rounded-xl bg-accent-magenta p-8 flex items-center justify-center text-center hover:scale-[1.02] transition-transform">
+                <SwiperSlide className="w-auto!">
+                  <div className="w-55 lg:w-60 h-55 rounded-xl bg-accent-magenta p-8 flex items-center justify-center text-center hover:scale-[1.02] transition-transform">
                     <h4 className="text-white font-bold text-sm md:text-[15px] leading-tight">Cultural Preservation</h4>
                   </div>
                 </SwiperSlide>
-                <SwiperSlide className="!w-auto">
-                  <div className="w-[220px] lg:w-[240px] h-[220px] rounded-xl bg-accent-blue-alt p-8 flex items-center justify-center text-center hover:scale-[1.02] transition-transform">
+                <SwiperSlide className="w-auto!">
+                  <div className="w-55 lg:w-60 h-55 rounded-xl bg-accent-blue-alt p-8 flex items-center justify-center text-center hover:scale-[1.02] transition-transform">
                     <h4 className="text-white font-bold text-sm md:text-[15px] leading-tight">Creator Empowerment and Community Building</h4>
                   </div>
                 </SwiperSlide>
@@ -273,10 +287,10 @@ const About = () => {
               
               {/* Impact Arrows */}
               <div className="w-full flex justify-center gap-4 mt-2">
-                <button className="impact-prev w-10 h-10 rounded-full border border-white text-white !flex items-center justify-center hover:bg-white hover:text-surface transition-colors cursor-pointer z-10 [&.swiper-button-disabled]:opacity-50 [&.swiper-button-disabled]:cursor-not-allowed [&.swiper-button-lock]:opacity-50 [&.swiper-button-lock]:cursor-not-allowed">
+                <button className="impact-prev w-10 h-10 rounded-full border border-white text-white flex! items-center justify-center hover:bg-white hover:text-surface transition-colors cursor-pointer z-10 [&.swiper-button-disabled]:opacity-50 [&.swiper-button-disabled]:cursor-not-allowed [&.swiper-button-lock]:opacity-50 [&.swiper-button-lock]:cursor-not-allowed">
                   <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" strokeWidth="2" strokeLinecap="round" strokeLinejoin="round"><path d="m15 18 l-6-6 6-6"/></svg>
                 </button>
-                <button className="impact-next w-10 h-10 rounded-full border border-white text-white !flex items-center justify-center hover:bg-white hover:text-surface transition-colors cursor-pointer z-10 [&.swiper-button-disabled]:opacity-50 [&.swiper-button-disabled]:cursor-not-allowed [&.swiper-button-lock]:opacity-50 [&.swiper-button-lock]:cursor-not-allowed">
+                <button className="impact-next w-10 h-10 rounded-full border border-white text-white flex! items-center justify-center hover:bg-white hover:text-surface transition-colors cursor-pointer z-10 [&.swiper-button-disabled]:opacity-50 [&.swiper-button-disabled]:cursor-not-allowed [&.swiper-button-lock]:opacity-50 [&.swiper-button-lock]:cursor-not-allowed">
                   <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" strokeWidth="2" strokeLinecap="round" strokeLinejoin="round"><path d="m9 18 l6-6 -6-6"/></svg>
                 </button>
               </div>
@@ -301,10 +315,10 @@ const About = () => {
             <div className="text-white pt-10">
               <p className="text-sm font-bold tracking-widest uppercase mb-4 text-white">OUR ECOSYSTEM</p>
               <h2 className="text-3xl md:text-4xl lg:text-5xl font-bold mb-6 leading-tight">Connected Through<br/>Creativity</h2>
-              <p className="text-white/90 leading-relaxed text-[15px] mb-8 max-w-[400px]">
+              <p className="text-white/90 leading-relaxed text-[15px] mb-8 max-w-100">
                 Rise Interactive Studios is building an interconnected ecosystem of Story Worlds, Experiences, Platforms and Innovation initiatives designed to inspire creativity, amplify voices and create lasting impact.
               </p>
-              <p className="text-white/90 leading-relaxed text-[15px] max-w-[400px]">
+              <p className="text-white/90 leading-relaxed text-[15px] max-w-100">
                 Explore the productions, programmes, platforms and experiences shaping our future
               </p>
             </div>
@@ -313,11 +327,11 @@ const About = () => {
             <div className="flex flex-col">
               <div className="grid grid-cols-2 gap-6 mb-8">
                 <VerticalPosterCard image="/MAKEMATION_IMG.png" footerText="Makemation" />
-                {/* <VerticalPosterCard 
+                <VerticalPosterCard 
                   // image="/AWOLOWO_IMG.png" 
-                  image="/HERO_CAROUSEL_IMG.jpeg"
-                  footerText="AWO" 
-                /> */}
+                  image="/Carousel_image/Gen. TY Danjuma/TY Danjuma Documentary Design.jpg"
+                  footerText="Gen. TY Danjuma" 
+                />
               </div>
               <div className="text-white">
                 <h3 className="text-xl font-bold mb-4">Building Connections Across Stories, Experiences and Communities</h3>
@@ -379,9 +393,9 @@ const About = () => {
                  { name: "Anthonia Akighga Iveren", role: "TExecutive Assistan", image: "/FOR_CREATORS_4.png" },
               ].map((item, idx) => (
                 <SwiperSlide key={idx}>
-                  <div className="w-full aspect-[3/4] rounded-3xl overflow-hidden relative shadow-lg group bg-black/50">
+                  <div className="w-full aspect-3/4 rounded-3xl overflow-hidden relative shadow-lg group bg-black/50">
                     <img src={item.image} alt={item.name} className="w-full h-full object-cover transition-transform duration-500 group-hover:scale-105" onError={(e) => e.currentTarget.style.display = 'none'} />
-                    <div className="absolute inset-x-0 bottom-0 h-3/4 bg-gradient-to-t from-black via-black/50 to-transparent z-10 pointer-events-none"></div>
+                    <div className="absolute inset-x-0 bottom-0 h-3/4 bg-linear-to-t from-black via-black/50 to-transparent z-10 pointer-events-none"></div>
                     <div className="absolute bottom-6 left-6 text-white z-20 pointer-events-none">
                       <h4 className="font-bold text-lg">{item.name}</h4>
                       <p className="text-white/80 text-sm">{item.role}</p>

@@ -103,7 +103,39 @@ const StoryWorlds = () => {
                   </p>
                 </div>
               }
-              image="/THE_FUTURE_IS_BRIGHT.png"
+              image="/Carousel_image/Gen. TY Danjuma/TY Danjuma Documentary Design.jpg"
+            />
+             <ContentCard
+              category="ORIGINAL SERIES"
+              title="Popular Jingo"
+              description={
+                <div className="flex flex-col gap-4 text-[13px] text-white/80 leading-relaxed">
+                  <div>
+                    <span className="font-bold text-white">Format:</span> Podcast Series<br />
+                    <span className="font-bold text-white">Status:</span> In Development
+                  </div>
+                  <p>
+                    Hosted By Toyosi Akerele-Ogunsiji, Popular Jingo Features Engaging Conversations With Leaders, Innovators, Creators And Changemakers Exploring Ideas, Opportunities And The Forces Shaping Africa And The World. Through Thoughtful Dialogue And Diverse Perspectives, The Series Creates A Space For Learning, Reflection And Meaningful Conversation.
+                  </p>
+                </div>
+              }
+              image="/Carousel_image/Gen. TY Danjuma/Gen TY Danjuma Book Mockup Front.jpg"
+            />
+             <ContentCard
+              category="ORIGINAL SERIES"
+              title="Popular Jingo"
+              description={
+                <div className="flex flex-col gap-4 text-[13px] text-white/80 leading-relaxed">
+                  <div>
+                    <span className="font-bold text-white">Format:</span> Podcast Series<br />
+                    <span className="font-bold text-white">Status:</span> In Development
+                  </div>
+                  <p>
+                    Hosted By Toyosi Akerele-Ogunsiji, Popular Jingo Features Engaging Conversations With Leaders, Innovators, Creators And Changemakers Exploring Ideas, Opportunities And The Forces Shaping Africa And The World. Through Thoughtful Dialogue And Diverse Perspectives, The Series Creates A Space For Learning, Reflection And Meaningful Conversation.
+                  </p>
+                </div>
+              }
+              image="/Carousel_image/Beyond the Ordinary Days Front Mockup.png"
             />
           </Carousel>
         </div>

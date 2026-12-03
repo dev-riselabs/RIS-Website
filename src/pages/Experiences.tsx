@@ -370,25 +370,25 @@ const Experiences = () => {
         </p>
 
         <div className="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-4 gap-4 md:gap-6">
-          <div className="bg-accent-orange rounded-2xl p-6 md:p-8 flex items-center justify-center text-center min-h-[140px] md:min-h-[160px] shadow-xl hover:scale-[1.02] transition-transform">
+          <div className="bg-accent-orange rounded-2xl p-6 md:p-8 flex items-center justify-center text-center min-h-35 md:min-h-40] shadow-xl hover:scale-[1.02] transition-transform">
             <span className="text-white font-bold text-sm md:text-[15px] drop-shadow-md px-2">Innovation Festivals</span>
           </div>
-          <div className="bg-accent-cyan rounded-2xl p-6 md:p-8 flex items-center justify-center text-center min-h-[140px] md:min-h-[160px] shadow-xl hover:scale-[1.02] transition-transform">
+          <div className="bg-accent-cyan rounded-2xl p-6 md:p-8 flex items-center justify-center text-center min-h-35 md:min-h-40] shadow-xl hover:scale-[1.02] transition-transform">
             <span className="text-white font-bold text-sm md:text-[15px] drop-shadow-md px-2">Creative Technology Experiences</span>
           </div>
-          <div className="bg-accent-brown rounded-2xl p-6 md:p-8 flex items-center justify-center text-center min-h-[140px] md:min-h-[160px] shadow-xl hover:scale-[1.02] transition-transform">
+          <div className="bg-accent-brown rounded-2xl p-6 md:p-8 flex items-center justify-center text-center min-h-35 md:min-h-40] shadow-xl hover:scale-[1.02] transition-transform">
             <span className="text-white font-bold text-sm md:text-[15px] drop-shadow-md px-2">Storytelling & Culture Platforms</span>
           </div>
-          <div className="bg-accent-blue-bright rounded-2xl p-6 md:p-8 flex items-center justify-center text-center min-h-[140px] md:min-h-[160px] shadow-xl hover:scale-[1.02] transition-transform">
+          <div className="bg-accent-blue-bright rounded-2xl p-6 md:p-8 flex items-center justify-center text-center min-h-35 md:min-h-40] shadow-xl hover:scale-[1.02] transition-transform">
             <span className="text-white font-bold text-sm md:text-[15px] drop-shadow-md px-2">Youth Innovation Programmes</span>
           </div>
-          <div className="bg-accent-green rounded-2xl p-6 md:p-8 flex items-center justify-center text-center min-h-[140px] md:min-h-[160px] shadow-xl hover:scale-[1.02] transition-transform">
+          <div className="bg-accent-green rounded-2xl p-6 md:p-8 flex items-center justify-center text-center min-h-35 md:min-h-40] shadow-xl hover:scale-[1.02] transition-transform">
             <span className="text-white font-bold text-sm md:text-[15px] drop-shadow-md px-2">Creator Economy Experiences</span>
           </div>
-          <div className="bg-accent-magenta-light rounded-2xl p-6 md:p-8 flex items-center justify-center text-center min-h-[140px] md:min-h-[160px] shadow-xl hover:scale-[1.02] transition-transform">
+          <div className="bg-accent-magenta-light rounded-2xl p-6 md:p-8 flex items-center justify-center text-center min-h-35 md:min-h-40] shadow-xl hover:scale-[1.02] transition-transform">
             <span className="text-white font-bold text-sm md:text-[15px] drop-shadow-md px-2">Global African Convenings</span>
           </div>
-          <div className="bg-accent-pink rounded-2xl p-6 md:p-8 flex items-center justify-center text-center min-h-[140px] md:min-h-[160px] shadow-xl hover:scale-[1.02] transition-transform">
+          <div className="bg-accent-pink rounded-2xl p-6 md:p-8 flex items-center justify-center text-center min-h-35 md:min-h-40] shadow-xl hover:scale-[1.02] transition-transform">
             <span className="text-white font-bold text-sm md:text-[15px] drop-shadow-md px-2">Learning & Future Skills Platforms</span>
           </div>
         </div>
