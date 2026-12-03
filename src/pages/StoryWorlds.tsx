@@ -90,48 +90,51 @@ const StoryWorlds = () => {
               image="/MAKEMATION_IMG.png"
             />
             <ContentCard
-              category="ORIGINAL SERIES"
-              title="Popular Jingo"
+              category="DOCUMENTARY"
+              title="TY DANJUMA: THE LEGACY OF A LIVING PILLAR"
               description={
                 <div className="flex flex-col gap-4 text-[13px] text-white/80 leading-relaxed">
                   <div>
-                    <span className="font-bold text-white">Format:</span> Podcast Series<br />
-                    <span className="font-bold text-white">Status:</span> In Development
+                    <span className="font-bold text-white">Format:</span> Biographical Documentary Film | Philanthropic Biography<br />
+                    <span className="font-bold text-white">Status:</span> In Development<br />
+                    <span className="font-bold text-white">Author, Producer and Director:</span> Toyosi Akerele-Ogunsiji
                   </div>
                   <p>
-                    Hosted By Toyosi Akerele-Ogunsiji, Popular Jingo Features Engaging Conversations With Leaders, Innovators, Creators And Changemakers Exploring Ideas, Opportunities And The Forces Shaping Africa And The World. Through Thoughtful Dialogue And Diverse Perspectives, The Series Creates A Space For Learning, Reflection And Meaningful Conversation.
+                   An authoritative literary and audiovisual documentation of the life, leadership, service and nation-building legacy through the life and contributions of one of Africa's most respected Statesmen and Philanthropists. The project seeks to preserve history while inspiring future generations of leaders.
                   </p>
                 </div>
               }
               image="/Carousel_image/Gen. TY Danjuma/TY Danjuma Documentary Design.jpg"
             />
              <ContentCard
-              category="ORIGINAL SERIES"
-              title="Popular Jingo"
+              category="BOOK"
+              title="TY DANJUMA: THE LEGACY OF A LIVING PILLAR"
               description={
                 <div className="flex flex-col gap-4 text-[13px] text-white/80 leading-relaxed">
                   <div>
-                    <span className="font-bold text-white">Format:</span> Podcast Series<br />
-                    <span className="font-bold text-white">Status:</span> In Development
+                    <span className="font-bold text-white">Format:</span> Biographical Documentary Film | Philanthropic Biography<br />
+                    <span className="font-bold text-white">Status:</span> In Development<br />
+                    <span className="font-bold text-white">Author, Producer and Director:</span> Toyosi Akerele-Ogunsiji
                   </div>
                   <p>
-                    Hosted By Toyosi Akerele-Ogunsiji, Popular Jingo Features Engaging Conversations With Leaders, Innovators, Creators And Changemakers Exploring Ideas, Opportunities And The Forces Shaping Africa And The World. Through Thoughtful Dialogue And Diverse Perspectives, The Series Creates A Space For Learning, Reflection And Meaningful Conversation.
+                   An authoritative literary and audiovisual documentation of the life, leadership, service and nation-building legacy through the life and contributions of one of Africa's most respected Statesmen and Philanthropists. The project seeks to preserve history while inspiring future generations of leaders.
                   </p>
                 </div>
               }
               image="/Carousel_image/Gen. TY Danjuma/Gen TY Danjuma Book Mockup Front.jpg"
             />
              <ContentCard
-              category="ORIGINAL SERIES"
-              title="Popular Jingo"
+              category="BOOK"
+              title="BEYOND THE ORDINARY DAYS"
               description={
                 <div className="flex flex-col gap-4 text-[13px] text-white/80 leading-relaxed">
                   <div>
-                    <span className="font-bold text-white">Format:</span> Podcast Series<br />
-                    <span className="font-bold text-white">Status:</span> In Development
+                    <span className="font-bold text-white">Format:</span> Book | Future Adaptation Potential<br />
+                    <span className="font-bold text-white">Status:</span> Published<br />
+                    <span className="font-bold text-white">Author:</span> Olumoroti Olivia Ogunsiji
                   </div>
                   <p>
-                    Hosted By Toyosi Akerele-Ogunsiji, Popular Jingo Features Engaging Conversations With Leaders, Innovators, Creators And Changemakers Exploring Ideas, Opportunities And The Forces Shaping Africa And The World. Through Thoughtful Dialogue And Diverse Perspectives, The Series Creates A Space For Learning, Reflection And Meaningful Conversation.
+                    A charming collection of imaginative stories that transforms ordinary days into unforgettable adventures for children and teenagers. Written by a young Nigerian author, the book invites readers into a world of wonder, creativity and discovery, where curiosity unlocks new possibilities and everyday moments become extraordinary experiences.
                   </p>
                 </div>
               }

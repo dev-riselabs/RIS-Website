@@ -107,13 +107,13 @@ const Home = () => {
               // image="/HERO_CAROUSEL_IMG.png"
               image="/MAKEMATION_IMG.png"
             />
-            <ContentCard
+            {/* <ContentCard
               category="Original Series"
               title="Popular Jingo"
               description="Hosted By Toyosi Akerele-Ogunsiji, Popular Jingo Features Engaging Conversations With Leaders, Innovators, Creators And Changemakers Exploring Ideas, Opportunities And The Forces Shaping Africa And The World. Through Thoughtful Dialogue And Diverse Perspectives, The Series Creates A Space For Learning, Reflection And Meaningful Conversation."
               // image="/HERO_CAROUSEL_IMG.png"
               image="/Makemation-National-Youth-AI-Festivals-For-Website.jpg-1-819x1024.jpeg"
-            />
+            /> */}
             <ContentCard
               category="Featured Experiences"
               title="Makemation National Youth AI Festivals"
