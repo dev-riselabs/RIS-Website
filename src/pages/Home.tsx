@@ -117,21 +117,21 @@ const Home = () => {
             <ContentCard
               category="Featured Experiences"
               title="Makemation National Youth AI Festivals"
-              description="The Makemation National Youth AI Festival Is A Nationwide Movement Introducing Young People To Artificial Intelligence, Creativity, Innovation And Future Skills. Designed To Inspire The Next Generation Of Innovators, Creators And Problem-Solvers, The Festival Brings Together Students, Educators, Entrepreneurs, Industry Leaders And Policymakers To Explore How Emerging Technologies Can Help Shape Africa's Future."
+              description="The Makemation National AI Festival is a multi-layered, immersive experience that combines storytelling, skills development, talent discovery and employment pathways within a single, integrated event format for young people across Nigeria."
               // image="/HERO_CAROUSEL_IMG.png"
               image="/Makemation-National-Youth-AI-Festivals-For-Website.jpg-1-819x1024.jpeg"
             />
             <ContentCard
               category="Featured Experiences"
               title="Afrobeat Policy Report Launch"
-              description="The Makemation National Youth AI Festival Is A Nationwide Movement Introducing Young People To Artificial Intelligence, Creativity, Innovation And Future Skills. Designed To Inspire The Next Generation Of Innovators, Creators And Problem-Solvers, The Festival Brings Together Students, Educators, Entrepreneurs, Industry Leaders And Policymakers To Explore How Emerging Technologies Can Help Shape Africa's Future."
+              description="Strategic partnership with Harvard University's Centre for African Societies and Economies (CSASE) and Harvard Law School to facilitate the local hosting of the inaugural Harvard Afrobeats Policy Report launch and an accompanying high-level industry convening that sought to promote evidence based research, policy dialogue and stakeholder collaboration to unlock the economic potential of Africa's music, culture and creative industries, while strengthening the ecosystem for data-driven growth, investment, innovation and global competitiveness."
               // image="/HERO_CAROUSEL_IMG.png"
               image="/Carousel_image/Afrobeat Policy Launch/IMG_0380 1.jpg"
             />
             <ContentCard
               category="Featured Experiences"
               title="AFRIFF"
-              description="The Makemation National Youth AI Festival Is A Nationwide Movement Introducing Young People To Artificial Intelligence, Creativity, Innovation And Future Skills. Designed To Inspire The Next Generation Of Innovators, Creators And Problem-Solvers, The Festival Brings Together Students, Educators, Entrepreneurs, Industry Leaders And Policymakers To Explore How Emerging Technologies Can Help Shape Africa's Future."
+              description="To drive local awareness of responsible AI adoption in Africa’s film and creative industries through AI creative masterclasses, industry dialogue and practical demonstrations, alongside the development of an AI in Filmmaking Policy Brief. The collaboration champions human centred innovation, creative ownership and responsible AI governance, positioning artificial intelligence as an enabler of African storytelling, cultural expression and creative industry growth."
               // image="/HERO_CAROUSEL_IMG.png"
               image="/Carousel_image/AFRIFF/IMG_2280.jpg"
             />
